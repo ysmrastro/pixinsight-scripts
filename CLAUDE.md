@@ -64,7 +64,7 @@ SOURCES=(
 
 | スクリプト | ソース | 状況 |
 |---|---|---|
-| StarPinWCS（旧 ManualImageSolver） | [ysmr3104/manual-image-solver](https://github.com/ysmr3104/manual-image-solver) | v3.0.0 (V8) |
+| StarPinWCS（旧 ManualImageSolver） | [ysmr3104/manual-image-solver](https://github.com/ysmr3104/manual-image-solver) | v3.1.0 (V8) |
 | MeteorComposer | [ysmr3104/meteor-composer](https://github.com/ysmr3104/meteor-composer) | 開発中（Phase 1 完成時に公開予定） |
 
 MeteorComposer の公開時には、既存 2 本の `#feature-id` も `ysmrastro` カテゴリへの同時掲載に変更する予定です。詳細は meteor-composer の `docs/requirements.md` 8.3 を参照。

@@ -5,7 +5,7 @@
       <brief_description>PixInsight scripts by ysmr3104</brief_description>
    </description>
    <platform os="all" arch="noarch" version="1.9.4:9.9.9">
-      <package fileName="StarPinWCS-3.0.0.zip" sha1="c0accca4b4597b263eed3d190e6c27534bc74d9c" type="script" releaseDate="20261206">
+      <package fileName="StarPinWCS-3.1.0.zip" sha1="69c4f518af5f20fdf1be1c40479d4f4185f90c04" type="script" releaseDate="20261206">
          <title>StarPinWCS</title>
          <description>
             <p>Pin stars to their sky coordinates by hand and compute a WCS solution (formerly ManualImageSolver).</p>
@@ -21,4 +21,4 @@
       </package>
    </platform>
 </xri>
-<Signature developerId="ysmr3104" timestamp="2026-12-06T09:58:22.458Z" encoding="Base64">Z2vsigIagJ7B6vlrclEF227km9RLpOKYK1YBIoGOAzcQHbN4wPdjJKtaVdfnSiEXoyLsKDItAoHJiFIijZ7UDA==</Signature>
+<Signature developerId="ysmr3104" timestamp="2026-12-06T10:36:12.577Z" encoding="Base64">AcbPCQThkmR8TmgK7x+1vpQF0pgRDLscLNcgpCSTOd2R0uJom7P/LfjYZgnoVq1EZvuYuC18TN4tpwdfKyhlCg==</Signature>

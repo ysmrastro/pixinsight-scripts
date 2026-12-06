@@ -58,13 +58,13 @@ SOURCES=(
 | `1.8.9:1.9.3` | 〜 1.9.3 | SpiderMonkey |
 | `1.9.4:9.9.9` | 1.9.4 〜 | V8 |
 
-ManualImageSolver は両エンジン向けに 2 パッケージを配信しています（SplitImageSolver は 2026-12 に CPD ルール対応で廃止）。これは SpiderMonkey で書いたものを V8 に移植した経緯によるものです。新規スクリプトで両対応するかはスクリプトごとに判断してください（MeteorComposer は V8 専用と決定済み）。
+配信中のスクリプトはすべて V8 専用です（2026-12 の CPD ルール対応で、SplitImageSolver を廃止し、ManualImageSolver の SpiderMonkey 版 1.4.1 を外した）。SpiderMonkey 版を配信する場合は、`<platform version="1.8.9:1.9.3">` のブロックを足します。
 
 ## 収録スクリプト
 
 | スクリプト | ソース | 状況 |
 |---|---|---|
-| ManualImageSolver | [ysmr3104/manual-image-solver](https://github.com/ysmr3104/manual-image-solver) | v1.4.1 (SpiderMonkey) / v2.0.0 (V8) |
+| StarPinWCS（旧 ManualImageSolver） | [ysmr3104/manual-image-solver](https://github.com/ysmr3104/manual-image-solver) | v3.0.0 (V8) |
 | MeteorComposer | [ysmr3104/meteor-composer](https://github.com/ysmr3104/meteor-composer) | 開発中（Phase 1 完成時に公開予定） |
 
 MeteorComposer の公開時には、既存 2 本の `#feature-id` も `ysmrastro` カテゴリへの同時掲載に変更する予定です。詳細は meteor-composer の `docs/requirements.md` 8.3 を参照。

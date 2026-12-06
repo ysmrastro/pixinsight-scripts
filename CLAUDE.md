@@ -44,7 +44,6 @@ GitHub Pages で配信しています。
 ```bash
 SOURCES=(
     "$HOME/private/pixinsight/manual-image-solver/repository:updates.xri"
-    "$HOME/private/pixinsight/split-image-solver/repository:updates-split.xri"
 )
 ```
 
@@ -59,14 +58,13 @@ SOURCES=(
 | `1.8.9:1.9.3` | 〜 1.9.3 | SpiderMonkey |
 | `1.9.4:9.9.9` | 1.9.4 〜 | V8 |
 
-既存 2 本（ManualImageSolver / SplitImageSolver）は両エンジン向けに 2 パッケージを配信しています。これは SpiderMonkey で書いたものを V8 に移植した経緯によるものです。新規スクリプトで両対応するかはスクリプトごとに判断してください（MeteorComposer は V8 専用と決定済み）。
+ManualImageSolver は両エンジン向けに 2 パッケージを配信しています（SplitImageSolver は 2026-12 に CPD ルール対応で廃止）。これは SpiderMonkey で書いたものを V8 に移植した経緯によるものです。新規スクリプトで両対応するかはスクリプトごとに判断してください（MeteorComposer は V8 専用と決定済み）。
 
 ## 収録スクリプト
 
 | スクリプト | ソース | 状況 |
 |---|---|---|
 | ManualImageSolver | [ysmr3104/manual-image-solver](https://github.com/ysmr3104/manual-image-solver) | v1.4.1 (SpiderMonkey) / v2.0.0 (V8) |
-| SplitImageSolver | [ysmr3104/split-image-solver](https://github.com/ysmr3104/split-image-solver) | v1.2.0 (SpiderMonkey) / v2.0.0 (V8) |
 | MeteorComposer | [ysmr3104/meteor-composer](https://github.com/ysmr3104/meteor-composer) | 開発中（Phase 1 完成時に公開予定） |
 
 MeteorComposer の公開時には、既存 2 本の `#feature-id` も `ysmrastro` カテゴリへの同時掲載に変更する予定です。詳細は meteor-composer の `docs/requirements.md` 8.3 を参照。

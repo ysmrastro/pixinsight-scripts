@@ -12,14 +12,6 @@ PixInsight 向け手動プレートソルバー。画像上の星を手動でク
 - v1.4.1: PixInsight 1.9.3 以前（SpiderMonkey エンジン）
 - v2.0.0: PixInsight 1.9.4 以降（V8 エンジン）
 
-### Split Image Solver
-
-広角星野写真向け自動プレートソルバー。画像をタイルに分割して各タイルを astrometry.net API またはローカル solve-field でソルブし、結果を統合して全体の WCS ソリューションを生成します。
-
-- ソース: [ysmr3104/split-image-solver](https://github.com/ysmr3104/split-image-solver)
-- v1.2.0: PixInsight 1.9.3 以前（SpiderMonkey エンジン）
-- v2.0.0: PixInsight 1.9.4 以降（V8 エンジン）
-
 ## インストール方法
 
 以下の URL を PixInsight のリポジトリリストに追加してください。
@@ -59,9 +51,7 @@ pixinsight-scripts/
 ├── updates.xri                    # 統合配信 XRI（署名済み）
 ├── integrate.sh                   # 統合スクリプト
 ├── ManualImageSolver-1.4.1.zip    # SpiderMonkey版
-├── ManualImageSolver-2.0.0.zip    # V8版
-├── SplitImageSolver-1.2.0.zip     # SpiderMonkey版
-└── SplitImageSolver-2.0.0.zip     # V8版
+└── ManualImageSolver-2.0.0.zip    # V8版
 ```
 
 ### リリースフロー
@@ -82,10 +72,6 @@ PixInsight で **Script > Development > CodeSign** を開き、変更した `.js
 # ManualImageSolver
 cd ~/private/pixinsight/manual-image-solver
 bash build-release.sh
-
-# SplitImageSolver
-cd ~/private/pixinsight/split-image-solver
-bash build-split-release.sh
 ```
 
 ビルド後、各 `repository/` ディレクトリに ZIP と中間 XRI が生成されます。生成物はソースリポジトリにコミットします。

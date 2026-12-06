@@ -4,12 +4,8 @@
       <title>ysmr3104 PixInsight Scripts</title>
       <brief_description>PixInsight scripts by ysmr3104</brief_description>
    </description>
-
    <platform os="all" arch="noarch" version="1.8.9:1.9.3">
-      <package fileName="ManualImageSolver-1.4.1.zip"
-               sha1="47b4b3dc819237e0eefcc1c5d02dc019b120b7f1"
-               type="script"
-               releaseDate="20260324">
+      <package fileName="ManualImageSolver-1.4.1.zip" sha1="47b4b3dc819237e0eefcc1c5d02dc019b120b7f1" type="script" releaseDate="20260324">
          <title>Manual Image Solver</title>
          <description>
             <p>Manual plate solver: interactively identify stars and compute a TAN-projection WCS solution.</p>
@@ -17,10 +13,7 @@
       </package>
    </platform>
    <platform os="all" arch="noarch" version="1.9.4:9.9.9">
-      <package fileName="ManualImageSolver-2.0.1.zip"
-               sha1="12e9287148d61b0ad88beb8099c328822a2bd916"
-               type="script"
-               releaseDate="20260819">
+      <package fileName="ManualImageSolver-2.0.1.zip" sha1="12e9287148d61b0ad88beb8099c328822a2bd916" type="script" releaseDate="20260819">
          <title>Manual Image Solver</title>
          <description>
             <p>Manual plate solver: interactively identify stars and compute a TAN-projection WCS solution.</p>
@@ -28,10 +21,7 @@
       </package>
    </platform>
    <platform os="all" arch="noarch" version="1.9.4:9.9.9">
-      <package fileName="MeteorComposer-1.2.0.zip"
-               sha1="8bd94c5d4ea558f8d10461627c32f8a766418505"
-               type="script"
-               releaseDate="20260830">
+      <package fileName="MeteorComposer-1.2.0.zip" sha1="8bd94c5d4ea558f8d10461627c32f8a766418505" type="script" releaseDate="20260830">
          <title>MeteorComposer</title>
          <description>
             <p>Detect meteors across a night of registered frames, screen the candidates by eye, and composite the accepted ones onto a master light.</p>
@@ -39,3 +29,4 @@
       </package>
    </platform>
 </xri>
+<Signature developerId="ysmr3104" timestamp="2026-12-06T09:43:35.835Z" encoding="Base64">QRYYpJj8II/t7RG3p9ulNuCxH35YohjzeBKNYzzx8EN4sJf5qcv7N3a56MWe/uIHT1g0lcamLoRBaIIkmmd8Cw==</Signature>

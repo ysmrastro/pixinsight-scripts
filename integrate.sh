@@ -13,7 +13,7 @@ SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 
 # ソースリポジトリの定義（パス:xriファイル名）
 SOURCES=(
-    "$HOME/private/pixinsight/manual-image-solver/repository:updates.xri"
+    "$HOME/private/pixinsight/star-pin-wcs/repository:updates.xri"
     "$HOME/private/pixinsight/meteor-composer/repository:updates-meteor.xri"
 )
 

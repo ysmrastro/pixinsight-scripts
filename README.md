@@ -9,7 +9,7 @@
 PixInsight 向け手動プレートソルバー（2.0.1 までの名前は Manual Image Solver）。画像上の星を手動でクリックしてカタログ座標を入力することで、WCS ソリューションを計算します。Python 不要、PJSR ダイアログ内で全操作が完結します。
 
 - ソース: [ysmr3104/star-pin-wcs](https://github.com/ysmr3104/star-pin-wcs)
-- v3.1.1: PixInsight 1.9.4 以降（V8 エンジン）。メニューは **Script > ysmrastro > StarPinWCS**
+- v3.1.2: PixInsight 1.9.4 以降（V8 エンジン）。メニューは **Script > ysmrastro > StarPinWCS**
 - 旧 ManualImageSolver がインストール済みの場合は、`src/scripts/ManualImageSolver` フォルダを削除してください（更新リポジトリは自動では消しません）
 
 ## インストール方法
@@ -50,7 +50,7 @@ PixInsight のバージョンに応じて適切なパッケージ（SpiderMonkey
 pixinsight-scripts/
 ├── updates.xri                    # 統合配信 XRI（署名済み）
 ├── integrate.sh                   # 統合スクリプト
-└── StarPinWCS-3.1.1.zip           # V8版
+└── StarPinWCS-3.1.2.zip           # V8版
 ```
 
 ### リリースフロー

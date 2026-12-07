@@ -5,7 +5,7 @@
       <brief_description>PixInsight scripts by ysmr3104</brief_description>
    </description>
    <platform os="all" arch="noarch" version="1.9.4:9.9.9">
-      <package fileName="StarPinWCS-3.1.1.zip" sha1="837d441e3588739e2e314e0f9cbaacdb756de568" type="script" releaseDate="20261207">
+      <package fileName="StarPinWCS-3.1.2.zip" sha1="54395ab47d34e6f52cf6e129da88971774650ab6" type="script" releaseDate="20261207">
          <title>StarPinWCS</title>
          <remove>src/scripts/ManualImageSolver,src/scripts/SplitImageSolver</remove>
          <description>
@@ -22,4 +22,4 @@
       </package>
    </platform>
 </xri>
-<Signature developerId="ysmr3104" timestamp="2026-12-07T01:43:06.306Z" encoding="Base64">pprSRc+IkqHxXkZYkxiz1i/ICZ2TJpI28GcQ9d8+ew11xIS1sONZXiRaYQdEUh0CZeY1nojlArwji2LPYt8pCg==</Signature>
+<Signature developerId="ysmr3104" timestamp="2026-12-07T08:50:51.175Z" encoding="Base64">CyrosNooyN5XIANOcmYn3iJl804wOsGaxRpgC2VzVfbNWh8iiwIkwDxZAi483emo0pZo7dc7QtdLe0v2zY5rCA==</Signature>

@@ -14,7 +14,7 @@
       </package>
    </platform>
    <platform os="all" arch="noarch" version="1.9.4:9.9.9">
-      <package fileName="MeteorComposer-1.3.1.zip" sha1="f5070f579ec4d5845045b8001a672002c8fd8ca2" type="script" releaseDate="20261218">
+      <package fileName="MeteorComposer-1.3.2.zip" sha1="fc3fc5a0190402366ca1580b4bbfbf103a8b283b" type="script" releaseDate="20261219">
          <title>MeteorComposer</title>
          <description>
             <p>Detect meteors across a night of registered frames, screen the candidates by eye, and composite the accepted ones onto a master light.</p>
@@ -22,4 +22,4 @@
       </package>
    </platform>
 </xri>
-<Signature developerId="ysmr3104" timestamp="2026-12-17T23:58:21.699Z" encoding="Base64">p8N1d/IbLNu345xOB+MC0x40iADuQ9+PJwgNdmdBY/u2DQIvi+F6wR+Eg5fq7MpdA5yj261jjwr9j5hFqP04Dw==</Signature>
+<Signature developerId="ysmr3104" timestamp="2026-12-19T02:55:30.539Z" encoding="Base64">C3U461dIHgJXmzIV0jRIi76Fg0HLa/TUXyA/pCNNxlIy4lyGS8fHnaLHQdlRLE9MMbGxq6N0DHKLrkIsZEpuBQ==</Signature>
